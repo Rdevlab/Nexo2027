@@ -174,7 +174,8 @@ export function AdminFinance() {
         </p>
         {feeShares.unassignedTeacherShare > 0 && (
           <p className="mt-2 text-sm font-medium text-amber-700 dark:text-amber-300">
-            Teacher share awaiting class assignment: {money(feeShares.unassignedTeacherShare)}
+            Teacher share awaiting class assignment:{" "}
+            {money(feeShares.unassignedTeacherShare)}
           </p>
         )}
       </Card>
