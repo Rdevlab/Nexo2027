@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+html { -webkit-tap-highlight-color: transparent; }
+body { @apply bg-slate-50 text-slate-900 antialiased dark:bg-slate-950 dark:text-slate-100; }
+.admin-neon {
+  background-color: #070b16;
+  background-image:
+    radial-gradient(ellipse at 82% 0%, rgba(34, 211, 238, 0.075), transparent 34rem),
+    radial-gradient(ellipse at 38% 100%, rgba(139, 92, 246, 0.055), transparent 38rem);
+}
+.admin-neon header {
+  border-bottom-color: rgba(34, 211, 238, 0.2);
+  box-shadow: 0 8px 24px -20px rgba(34, 211, 238, 0.75);
+}
+.admin-neon header button:not(:disabled):hover {
+  color: #a5f3fc;
+  box-shadow: 0 0 16px -5px rgba(34, 211, 238, 0.7);
+}
+.admin-neon main h1 {
+  text-shadow: 0 0 18px rgba(34, 211, 238, 0.16);
+}
+.admin-neon main .rounded-2xl.border {
+  border-color: rgba(34, 211, 238, 0.2);
+  box-shadow: 0 0 22px -18px rgba(34, 211, 238, 0.8);
+  transition: border-color 180ms ease, box-shadow 180ms ease;
+}
+.admin-neon main .rounded-2xl.border:hover {
+  border-color: rgba(34, 211, 238, 0.38);
+  box-shadow: 0 0 24px -15px rgba(34, 211, 238, 0.85);
+}
+.admin-neon main button:not(:disabled):hover {
+  box-shadow: 0 0 16px -7px rgba(34, 211, 238, 0.6);
+}
+.admin-neon main input:not([type="checkbox"]):focus,
+.admin-neon main select:focus,
+.admin-neon main textarea:focus {
+  border-color: #22d3ee;
+  box-shadow: 0 0 0 2px rgba(34, 211, 238, 0.18), 0 0 18px -8px rgba(34, 211, 238, 0.75);
+}
+.admin-neon [role="dialog"] {
+  border: 1px solid rgba(34, 211, 238, 0.25);
+  box-shadow: 0 0 38px -18px rgba(34, 211, 238, 0.7);
+}
+.admin-neon .bg-emerald-100 {
+  background-color: rgba(34, 211, 238, 0.15);
+}
+.admin-neon .text-emerald-900 {
+  color: #cffafe;
+}
+.admin-neon .dark\:bg-emerald-900:is(.dark *) {
+  background-color: rgba(34, 211, 238, 0.18);
+}
+.admin-neon .dark\:text-emerald-100:is(.dark *) {
+  color: #cffafe;
+}
+@media (prefers-reduced-motion: reduce) {
+  .admin-neon *,
+  .admin-neon *::before,
+  .admin-neon *::after {
+    transition-duration: 0.01ms !important;
+  }
+}
